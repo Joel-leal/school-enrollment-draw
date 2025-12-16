@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/school-enrollment-draw/static/css/main.aeb6504f.css",
+    "main.js": "/school-enrollment-draw/static/js/main.74e7df4f.js",
+    "static/media/logo.png": "/school-enrollment-draw/static/media/logo.ceed3c9e122138f4ed22.png",
+    "index.html": "/school-enrollment-draw/index.html",
+    "main.aeb6504f.css.map": "/school-enrollment-draw/static/css/main.aeb6504f.css.map",
+    "main.74e7df4f.js.map": "/school-enrollment-draw/static/js/main.74e7df4f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.aeb6504f.css",
+    "static/js/main.74e7df4f.js"
+  ]
+}
