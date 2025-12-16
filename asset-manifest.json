@@ -1,14 +1,14 @@
 {
   "files": {
-    "main.css": "/school-enrollment-draw/static/css/main.aeb6504f.css",
-    "main.js": "/school-enrollment-draw/static/js/main.4aab868d.js",
+    "main.css": "/school-enrollment-draw/static/css/main.2e84afdb.css",
+    "main.js": "/school-enrollment-draw/static/js/main.34cd7c35.js",
     "static/media/logo.png": "/school-enrollment-draw/static/media/logo.ceed3c9e122138f4ed22.png",
     "index.html": "/school-enrollment-draw/index.html",
-    "main.aeb6504f.css.map": "/school-enrollment-draw/static/css/main.aeb6504f.css.map",
-    "main.4aab868d.js.map": "/school-enrollment-draw/static/js/main.4aab868d.js.map"
+    "main.2e84afdb.css.map": "/school-enrollment-draw/static/css/main.2e84afdb.css.map",
+    "main.34cd7c35.js.map": "/school-enrollment-draw/static/js/main.34cd7c35.js.map"
   },
   "entrypoints": [
-    "static/css/main.aeb6504f.css",
-    "static/js/main.4aab868d.js"
+    "static/css/main.2e84afdb.css",
+    "static/js/main.34cd7c35.js"
   ]
 }
